@@ -1,0 +1,1 @@
+# ktakeda.github.io
